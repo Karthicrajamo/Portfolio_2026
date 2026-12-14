@@ -124,3 +124,26 @@ h1{font-size:clamp(4.1rem,7.7vw,7.7rem);margin:20px 0 24px}.dot,h1 em{color:var(
 [data-theme=dark] .education{background:var(--soft)}
 [data-theme=dark] .snapshot{background:#151e42;border-block:1px solid #24306a}
 @media(max-width:560px){.nav-end{grid-column:2;grid-row:1}.theme-toggle{width:36px;height:36px}}
+
+/* ---------- Prism card + 2-column project grid ---------- */
+.art.amber{--abg:#f6e7cf;color:#9a5b12;background-color:var(--abg)}
+[data-theme=dark] .art.amber{--abg:#2d2214;color:#f0b469}
+.mini-links+.mini-links{margin-top:6px}
+
+/* ---------- diagram project switch ---------- */
+.diagram-switch{margin-left:auto;display:inline-flex;gap:2px;padding:3px;border:1px solid #ffffff2e;border-radius:7px}
+.diagram-switch button{font:700 .7rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#b7c9fc;background:transparent;border:0;border-radius:5px;padding:6px 9px;min-height:32px;cursor:pointer}
+.diagram-switch button:hover{color:white}
+.diagram-switch button[aria-pressed=true]{background:#dce6ff;color:#132550}
+.diagram-switch button:focus-visible{outline-color:white}
+@media(max-width:560px){.diagram-switch button{padding:5px 7px;font-size:.62rem}}
+/* ---------- email row ---------- */
+.email-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.email{font:700 1rem var(--mono);color:var(--blue);word-break:break-all}
+.copy{font-size:.82rem;font-weight:700;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:6px 13px;min-height:34px;cursor:pointer}
+.copy:hover{border-color:var(--blue);color:var(--blue)}
+/* ---------- scroll reveal ---------- */
+.reveal{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.reveal.pre{opacity:0;transform:translateY(18px)}
+.projects .reveal:nth-child(2){transition-delay:.08s}.projects .reveal:nth-child(3){transition-delay:.16s}
+@media print{.reveal.pre{opacity:1;transform:none}}
