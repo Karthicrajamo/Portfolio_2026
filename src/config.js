@@ -16,7 +16,7 @@
   GitHub URL from a separate repository). Leave it empty to use the bundled
   public/Karthic-Raja-Resume.pdf instead.
 */
-export const RESUME_SHARE_URL = 'https://drive.google.com/file/d/1b9OethF2XSuioiMeZu-fqDASRWlBmfLc/view?usp=sharing';
+export const RESUME_SHARE_URL = 'https://drive.google.com/file/d/1WY1DmtT4VKGhbjFhVW_ZwVnYFiqSU4KL/view?usp=sharing';
 
 const RESUME_FALLBACK = './Karthic-Raja-Resume.pdf';
 

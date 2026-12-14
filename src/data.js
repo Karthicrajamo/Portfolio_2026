@@ -7,7 +7,7 @@ const docmindStages = [
 const prismStages = [
   {key: 'admit', name: 'Admit', steps: ['Virtual API key', 'Model allowlist', 'Budget + rate limit'], label: 'PER-TEAM · SLIDING WINDOW', caption: 'Each request is checked against its team key: allowed models, monthly budget and a sliding-window rate limit, before any provider is called.'},
   {key: 'route', name: 'Route', steps: ['Semantic cache', 'Model mapping', 'Pick provider'], label: 'CACHE HIT → NO MODEL CALL', caption: 'Repeat questions are answered from the semantic cache. Misses are mapped to a provider model through configuration, not code.'},
-  {key: 'recover', name: 'Recover', steps: ['Timeouts', 'Backoff retries', 'Cross-provider failover'], label: 'OPENROUTER ⇄ OLLAMA', caption: 'Connect and read timeouts, retries with exponential backoff and per-provider connection limits; if a provider keeps failing, traffic fails over to the next.'},
+  {key: 'recover', name: 'Recover', steps: ['Timeouts', 'Backoff retries', 'Cross-provider failover'], label: 'PRIMARY ⇄ FALLBACK PROVIDER', caption: 'Connect and read timeouts, retries with exponential backoff and per-provider connection limits; if a provider keeps failing, traffic fails over to the next.'},
 ];
 
 export const diagrams = [
